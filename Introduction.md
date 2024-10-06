@@ -1,4 +1,3 @@
-# Introduction
 ### WASP.BinaryToBarrelConverter is a DataPack Creator for all Minecraft Versions.
 ***
 
